@@ -70,6 +70,8 @@ brew "libpq"
 brew "librsvg"
 # Generic library support script
 brew "libtool"
+# MCP server for Grafana
+brew "mcp-grafana"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
 # Simple tool to make locally trusted development certificates
