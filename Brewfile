@@ -8,6 +8,7 @@ tap "ariga/tap", trusted: { formulae: ["atlas"] }
 tap "chargepoint/xcparse", "https://github.com/ChargePoint/homebrew-xcparse"
 tap "chiselstrike/tap"
 tap "egoist/tap"
+tap "getsentry/tools", trusted: { formulae: ["sentry"] }
 tap "hashicorp/tap"
 tap "peterldowns/tap"
 tap "stripe/stripe-cli"
@@ -92,6 +93,8 @@ brew "rbenv"
 brew "rclone"
 # Intuitive find & replace CLI
 brew "sd"
+# Sentry command-line tool for error monitoring and debugging
+brew "getsentry/tools/sentry"
 # Autoformat shell script source code
 brew "shfmt"
 # SMART hard drive monitoring
