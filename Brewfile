@@ -11,6 +11,7 @@ tap "egoist/tap"
 tap "getsentry/tools", trusted: { formulae: ["sentry"] }
 tap "hashicorp/tap"
 tap "peterldowns/tap"
+tap "posthog/tap", trusted: { formulae: ["hog"] }
 tap "stripe/stripe-cli"
 tap "supabase/tap"
 tap "teamookla/speedtest", trusted: { formulae: ["speedtest"] }
@@ -85,6 +86,8 @@ brew "openldap"
 brew "openssl@1.1"
 # PDF rendering library (pdftoppm, pdftotext); used by Claude Code to read PDFs
 brew "poppler"
+# PostHog command line
+brew "posthog/tap/hog"
 # Install various Ruby versions and implementations
 brew "ruby-build"
 # Ruby version manager
