@@ -17,4 +17,4 @@ dock-bounce = false
 sidebar-rows = compact
 git-status = true
 focus-follows-mouse = false
-wrap-lines = true
+wrap-lines = false
