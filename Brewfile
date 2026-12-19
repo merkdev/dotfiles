@@ -86,6 +86,8 @@ brew "openldap"
 brew "openssl@1.1"
 # PDF rendering library (pdftoppm, pdftotext); used by Claude Code to read PDFs
 brew "poppler"
+# PlanetScale CLI
+brew "pscale"
 # PostHog command line
 brew "posthog/tap/hog"
 # Install various Ruby versions and implementations
