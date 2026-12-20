@@ -12,6 +12,7 @@ tap "getsentry/tools", trusted: { formulae: ["sentry"] }
 tap "hashicorp/tap"
 tap "peterldowns/tap"
 tap "posthog/tap", trusted: { formulae: ["hog"] }
+tap "revenuecat/tap", trusted: { formulae: ["rc"] }
 tap "stripe/stripe-cli"
 tap "supabase/tap"
 tap "teamookla/speedtest", trusted: { formulae: ["speedtest"] }
@@ -96,6 +97,8 @@ brew "ruby-build"
 brew "rbenv"
 # Rsync for cloud storage
 brew "rclone"
+# RevenueCat CLI (rc)
+brew "revenuecat/tap/rc"
 # Intuitive find & replace CLI
 brew "sd"
 # Sentry command-line tool for error monitoring and debugging
